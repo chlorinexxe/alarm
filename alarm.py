@@ -1,9 +1,9 @@
-#!/usr/bin/env python3
-"""alarm.py - CLI alarm clock (Windows). Run: python alarm.py"""
-
+# Imports 
 import json, sys, time, threading, msvcrt
 from datetime import datetime, timedelta
 from pathlib import Path
+
+# Global Variables 
 
 DATA_FILE = Path(__file__).parent / "alarms.json"
 DEFAULT_SNOOZE = 5
